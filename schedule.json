@@ -1,0 +1,15 @@
+{
+  "generated": "placeholder",
+  "note": "Public placeholder — contains NO personal data. Your real stack stays on your phone: open the app, tap the menu, and Import your exported schedule. That file is saved in your browser only, never uploaded.",
+  "blocks": [
+    {
+      "id": "morning_fasted", "title": "Morning · before food", "time": "08:30",
+      "items": [
+        { "id": "example1", "name": "Import your stack →", "brand": "Menu (⋯) ▸ Import", "dose": "tap the ⋯ button", "rx": false, "loggable": false }
+      ]
+    },
+    { "id": "morning_fed", "title": "Morning · after breakfast", "time": "09:30", "items": [] },
+    { "id": "late_morning", "title": "Late morning", "time": "11:00", "items": [] },
+    { "id": "evening", "title": "Evening", "time": "21:00", "items": [] }
+  ]
+}
