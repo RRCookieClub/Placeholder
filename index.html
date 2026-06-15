@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Stack Tracker — Today</title>
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Stack" />
+  <meta name="theme-color" content="#5c75eb" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="icon" href="icon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <div class="kicker">STACK TRACKER · FALLBACK</div>
+      <h1 id="dateLabel">Today</h1>
+    </div>
+    <button id="menuBtn" class="ghost" aria-label="Menu">⋯</button>
+  </header>
+
+  <main id="app">
+    <p class="loading">Loading schedule…</p>
+  </main>
+
+  <div id="sheet" class="sheet hidden">
+    <div class="sheet-card">
+      <h2>Data &amp; backup</h2>
+      <p class="muted">This is the lightweight fallback. It shows the schedule the native app exported and lets you log doses offline. It does <strong>not</strong> auto-sync back to the native app.</p>
+      <label class="filebtn">
+        Import schedule from native app
+        <input type="file" id="importFile" accept="application/json" hidden />
+      </label>
+      <button id="exportLog" class="primary">Export today's log (JSON)</button>
+      <button id="resetDefault" class="ghostwide">Reset to built-in schedule</button>
+      <button id="closeSheet" class="ghostwide">Close</button>
+      <p class="muted small" id="status"></p>
+    </div>
+  </div>
+
+  <footer class="foot">On-device only · works offline · no account</footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
